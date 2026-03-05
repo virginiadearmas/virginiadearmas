@@ -2,7 +2,7 @@
 
 💻 ASIR student (Administración de Sistemas Informáticos en Red)  
 📍 Santa Cruz de Tenerife  
-🎯 Future Sysadmin / DevOps
+🎯 Future Systems Administrator (Linux / Networking)
 
 ---
 
