@@ -4,7 +4,7 @@
 📍 Santa Cruz de Tenerife  
 🎯 Future Systems Administrator (Linux / Networking)
 
----
+
 
 ## 🚀 Projects
 
@@ -21,7 +21,7 @@ Features:
 🔗 Repository  
 https://github.com/virginiadearmas/game-ranking-php
 
----
+
 
 ## 🛠️ Technologies
 
@@ -32,8 +32,14 @@ https://github.com/virginiadearmas/game-ranking-php
 - Apache
 - Git & GitHub
 
----
+## 📚 Currently learning
 
+- Linux administration
+- Networking fundamentals
+- Databases (MariaDB / PostgreSQL)
+- System automation
+
+  
 ## 📫 Contact
 
 Email: Virginiadearmas92@gmail.com  
