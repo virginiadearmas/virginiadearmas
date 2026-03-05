@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Virginia 👋
 
-<!--
-**virginiadearmas/virginiadearmas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 ASIR student (Administración de Sistemas Informáticos en Red)  
+📍 Santa Cruz de Tenerife  
+🎯 Future Sysadmin / DevOps
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🎮 Game Ranking (PHP + MariaDB)
+Personal web app to manage my video game ranking.
+
+Features:
+- CRUD system
+- Filters and search
+- MariaDB database
+- PHP backend
+- Apache (XAMPP)
+
+🔗 Repository  
+https://github.com/virginiadearmas/game-ranking-php
+
+---
+
+## 🛠️ Technologies
+
+- Linux
+- Networking
+- PHP
+- MariaDB / MySQL
+- Apache
+- Git & GitHub
+
+---
+
+## 📫 Contact
+
+Email: Virginiadearmas92@gmail.com  
+GitHub: https://github.com/virginiadearmas
